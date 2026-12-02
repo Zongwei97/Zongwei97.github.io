@@ -503,3 +503,61 @@ h2 {
 .scroll-box .misc-row {
   align-items: start;
 }
+
+/* Junior collaborators */
+.students {
+  padding: 0 16px 8px;
+}
+
+.student-section {
+  font-size: 18px;
+  font-weight: 400;
+  margin: 12px 0 4px;
+}
+
+.student-group {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 12px 0 8px;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.student-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.student {
+  border: 1px solid #e6e6e6;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+
+.student-name {
+  font-weight: 700;
+}
+
+.student-kind,
+.student-where {
+  color: var(--text-muted);
+  font-size: 13px;
+}
+
+.student-topic {
+  margin: 2px 0;
+}
+
+@media (max-width: 800px) {
+  .student-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .student-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
