@@ -561,3 +561,25 @@ h2 {
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+/* Services */
+.services {
+  padding: 0 16px;
+}
+
+.service-group {
+  margin-bottom: 10px;
+}
+
+.service-label {
+  font-weight: 700;
+}
+
+.services ul {
+  margin: 2px 0 0;
+  padding-left: 20px;
+}
+
+.services li {
+  padding: 1px 0;
+}
