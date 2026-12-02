@@ -477,3 +477,29 @@ h2 {
     width: 104px;
   }
 }
+
+.scroll-box {
+  max-height: 420px;
+  overflow-y: auto;
+  margin: 0 16px;
+  border-left: 3px solid #e6e6e6;
+}
+
+.thumb {
+  width: 160px;
+  height: auto;
+  max-height: 200px;
+  object-fit: contain;
+  display: block;
+  border-radius: 4px;
+}
+
+@media (max-width: 640px) {
+  .thumb {
+    width: 104px;
+  }
+}
+
+.scroll-box .misc-row {
+  align-items: start;
+}
