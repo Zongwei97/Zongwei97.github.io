@@ -598,3 +598,9 @@ h2 {
   width: auto;
   display: block;
 }
+
+.funding-note {
+  margin-top: 12px;
+  font-size: 14px;
+  color: #555;
+}
