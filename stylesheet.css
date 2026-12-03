@@ -583,3 +583,18 @@ h2 {
 .services li {
   padding: 1px 0;
 }
+
+/* Funding */
+.funding {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 32px;
+  margin-top: 8px;
+}
+
+.funding img {
+  height: 64px;
+  width: auto;
+  display: block;
+}
