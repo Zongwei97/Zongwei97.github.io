@@ -606,22 +606,27 @@ h2 {
 }
 
 .affil-logos {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
   align-items: center;
-  gap: 14px 26px;
+  justify-items: center;
+  gap: 18px 24px;
   margin: 8px 0 4px;
+}
+.affil-logos a {
+  display: flex;
+  justify-content: center;
+  width: 100%;
 }
 .affil-logos img {
   height: 44px;
-  width: auto;
+  max-width: 100%;
+  object-fit: contain;
   display: block;
-}
-@media (max-width: 480px) {
-  .affil-logos img { height: 32px; }
 }
 .affil-logos img[src$="eth.png"] { height: 28px; }
 @media (max-width: 480px) {
-  .affil-logos img[src$="eth.png"] { height: 20px; }
+  .affil-logos { gap: 12px 10px; }
+  .affil-logos img { height: 28px; }
+  .affil-logos img[src$="eth.png"] { height: 18px; }
 }
