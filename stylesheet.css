@@ -604,3 +604,24 @@ h2 {
   font-size: 14px;
   color: #555;
 }
+
+.affil-logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px 26px;
+  margin: 8px 0 4px;
+}
+.affil-logos img {
+  height: 44px;
+  width: auto;
+  display: block;
+}
+@media (max-width: 480px) {
+  .affil-logos img { height: 32px; }
+}
+.affil-logos img[src$="eth.png"] { height: 28px; }
+@media (max-width: 480px) {
+  .affil-logos img[src$="eth.png"] { height: 20px; }
+}
